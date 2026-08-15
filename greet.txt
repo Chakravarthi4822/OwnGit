@@ -2,3 +2,5 @@ Hey hi i am chakri and you
 i am learning Linux
 i love you buddy
 this is conflict.
+this is conflict message
+
