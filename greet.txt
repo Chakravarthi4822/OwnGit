@@ -4,3 +4,4 @@ i love you buddy
 this is conflict.
 this is conflict message
 THIS IS FROM GITHUB COMMIT
+THIS IS GIT
